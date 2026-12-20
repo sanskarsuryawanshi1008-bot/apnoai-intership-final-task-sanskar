@@ -111,7 +111,7 @@ ApnoAI – Web Development Intern
 
 - Portfolio: https://sanskarsuryavanshi.oneapp.dev/
 - LinkedIn: https://www.linkedin.com/in/sanskar-suryavanshi-7b4a52375/
-- GitHub: https://github.com/sanskarsuryavanshi1008-bot
+- GitHub: https://github.com/sanskarsuryawanshi1008-bot
 
 ## 📄 License
 
